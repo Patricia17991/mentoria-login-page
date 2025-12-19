@@ -1,0 +1,107 @@
+/* Estilo padrão (Geralmente para telas grandes/Desktop) */
+body {
+    background-color: lightblue;  
+}
+
+* {
+    p {
+        color:blue;
+    }
+}
+
+/*media queries
+/* "Se a tela tiver no máximo 600px de largura (Celulares)..." */
+@media screen and (max-width: 600px) {
+   
+}
+
+
+
+/*ANTES DE TUDO!
+Resumo de Precedência (Peso)
+
+Se você aplicar estilos conflitantes na mesma tag, o CSS segue uma ordem de importância (especificidade):
+
+    Estilo Inline (direto na tag HTML): style="..." - Ganha de todos.
+
+    ID (#): Muito forte.
+
+    Classe (.): Força média.
+
+    Elemento (tag): O mais fraco.*/
+
+ 
+
+/*@media: É a regra que inicia a consulta.
+
+screen: Indica que o estilo é para telas (em vez de impressões de papel, por exemplo).
+
+(max-width: 600px): É a condição. Ela diz: "Aplique as regras abaixo apenas se a largura da tela for de até 600 pixels".
+
+Herança: Tudo o que não for alterado dentro da Media Query continuará valendo do estilo padrão. Você só escreve o que deseja mudar.
+
+/*TIPOS DE REFERÊNCIAS NO CSS - aqui vc referênciaa as tags do css
+/*Seletor de Elemento (Tag)
+
+Este é o nível mais básico. Ele seleciona todas as tags daquele tipo na página.
+
+    Uso: Quando você quer um estilo padrão para todo o site.
+
+/* Todas as tags <p> do site ficarão azuis */
+p {
+    color: blue;
+}
+
+/*Seletor de Classe (.)
+
+/*É o mais utilizado no dia a dia. Você cria um nome para o estilo e o aplica em qualquer tag usando o atributo class.
+
+    Uso: Para estilos que se repetem em diferentes elementos.
+    
+/* No CSS (usa o ponto final) */
+.bolo {
+    font-weight: bold;
+    color: red;
+}
+
+/*Seletor de ID (#) (ele é como um RG da tag)
+
+O ID deve ser único na página. Ele funciona como o "CPF" de um elemento.
+
+    Uso: Para elementos que só aparecem uma vez, como o topo (header) ou o rodapé (footer).
+
+    /* No CSS (usa a cerquilha/hashtag) */
+#limao{
+    background-color: black;
+}
+
+/*Seletores de Relação (Hierarquia)
+
+Você pode selecionar tags baseando-se na posição delas dentro de outras.
+
+    Descendente: Seleciona uma tag que está dentro de outra.
+
+    /* Seleciona apenas o <span> que estiver dentro de um <div> */
+div span {
+    text-decoration: underline;
+}
+
+/*Filho Direto (>): Seleciona apenas se for o filho imediato.
+
+/* Seleciona o <li> que é filho direto do <ul> */
+ul > li {
+    list-style: none;
+}
+/*acima é aquela questão de hierarquia familiar, os parentes próximos herdam primeiro.
+
+/*Seletor Universal (*)
+
+Seleciona absolutamente tudo na página. Muito usado para "resetar" margens e espaçamentos padrão do navegador.
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+

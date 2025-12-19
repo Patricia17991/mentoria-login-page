@@ -1,0 +1,66 @@
+#A POO E SEUS PILARES VÃO PARA O HTML, CSS TAMBÉM
+
+#Abstração,Simplificação,"""Só o que importa"""
+#Encapsulamento,Proteção,"""Cofre"""
+#Herança,Reutilização,"""Filho de peixe..."""
+#Polimorfismo,Evolução,"""Múltiplas formas"""
+
+#=====================================================================================================================================================================+
+
+# TAGS de media queries:  As Media Queries são filtros que você aplica no seu CSS para que o estilo mude de acordo com o tamanho da tela (ou outras características, como orientação).
+
+#Para que elas funcionem corretamente, a tag viewport que vimos antes precisa estar presente no HTML.
+
+#name="viewport"
+
+   # O que é: Identifica que esta configuração é sobre a janela de visualização (o viewport).
+
+  #  Função: Avisa ao navegador: "Ei, preste atenção em como você deve renderizar esta página dependendo do tamanho da tela do usuário".
+
+ # width=device-width
+
+   # O que é: Define a largura da página.
+
+   # Função: Diz para o site assumir a largura exata do aparelho que o usuário está usando. Se for um iPhone com 390px de largura, o site terá 390px. Sem isso, o celular simula uma largura de desktop (geralmente 980px), fazendo tudo parecer pequeno.
+
+#initial-scale=1.0
+
+ #   O que é: Define o nível de zoom inicial.
+
+  #  Função: Garante que, ao carregar a página pela primeira vez, ela esteja na escala real (1:1). Ou seja, nem com zoom (muito perto) nem afastada (muito longe).
+
+#Essa tag diz ao celular: "Não tente adivinhar o tamanho. Use o tamanho real da tela do usuário e não aplique zoom automático."
+
+#Tudo o que você quer que o usuário veja (textos, imagens, botões) precisa estar dentro das tags <body> e </body>. O que estiver fora delas (como no <head>) são apenas configurações internas.
+
+#======================================================================================================================================================================================================================================================================
+
+#TAGS SEM FECHAMENTO:
+<img src="caminho-da-imagem.jpg" alt="Descrição da imagem">
+<area>
+
+<base>
+
+<br>
+
+<col>
+
+<embed>
+
+<hr>
+
+<img>
+
+<input>
+
+<link>
+
+<meta>
+
+<param/> 
+
+<source>
+
+<track>
+
+<wbr>
